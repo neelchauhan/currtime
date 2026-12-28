@@ -1,3 +1,11 @@
+== DEPRECATION NOTICE ==
+
+I no loger maintain this tool. This was a cool demo when I was getting my feet
+wet with C. But this tool hasn't been updated in over a decade.
+
+It's still available for people who want to download it, but expect no feature or
+security updates.
+
 == WHAT IS currtime? ==
 
 currtime is an enhanced command-line operated real time clock.
